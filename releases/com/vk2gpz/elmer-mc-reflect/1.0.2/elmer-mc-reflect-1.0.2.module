@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-reflect",
+    "version": "1.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-reflect-1.0.2.jar",
+          "url": "elmer-mc-reflect-1.0.2.jar",
+          "size": 19310,
+          "sha512": "6b9aad051c4fdfed40db16c369d5b89a61880e84ebb63661af27a6e0178d8cbd4eb014426283b8438761c95bfe215990df91603ac1ab9d1c2f27ad0a07534ae8",
+          "sha256": "7a068db0b491a67cd1782daea44e02c78c36909d2802cef6e3c3b1e63a714cca",
+          "sha1": "f6b6b87e223e1f112112a6eafcceb7b1418d71ca",
+          "md5": "f9410cd8aaa1ae22d418bbf325628a60"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-version",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mc-reflect-1.0.2.jar",
+          "url": "elmer-mc-reflect-1.0.2.jar",
+          "size": 19310,
+          "sha512": "6b9aad051c4fdfed40db16c369d5b89a61880e84ebb63661af27a6e0178d8cbd4eb014426283b8438761c95bfe215990df91603ac1ab9d1c2f27ad0a07534ae8",
+          "sha256": "7a068db0b491a67cd1782daea44e02c78c36909d2802cef6e3c3b1e63a714cca",
+          "sha1": "f6b6b87e223e1f112112a6eafcceb7b1418d71ca",
+          "md5": "f9410cd8aaa1ae22d418bbf325628a60"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-reflect-1.0.2-javadoc.jar",
+          "url": "elmer-mc-reflect-1.0.2-javadoc.jar",
+          "size": 4150716,
+          "sha512": "5cfd921dc86af1571a60ead54cf1e9444bda6e5b21fbdc6554a41db7426e55d19a02ac98792ef379ebe5bceb340dae4e47a5da67ee7f947beb7499c4368ee126",
+          "sha256": "9c15e36bb1803bd7edb588569c4997571c139dba7be9b74e9f63c1771a7bb5f9",
+          "sha1": "84bc034315f4ac718cce805c9010917894889a8c",
+          "md5": "eb12619fe29d740a79fca08f5d099e61"
+        }
+      ]
+    }
+  ]
+}
