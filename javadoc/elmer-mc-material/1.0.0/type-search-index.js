@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.vk2gpz.elmer.mc.material","l":"MaterialUtil.ColorCode","k":"9"},{"p":"com.vk2gpz.elmer.mc.material","l":"MaterialUtil.MatchType","k":"9"},{"p":"com.vk2gpz.elmer.mc.material","l":"MaterialUtil"},{"p":"com.vk2gpz.elmer.mc.material","l":"SerializableMaterial"}];updateSearchResults();

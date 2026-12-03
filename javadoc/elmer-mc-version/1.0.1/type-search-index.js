@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.vk2gpz.elmer.mc.version","l":"ModernImpl"},{"p":"com.vk2gpz.elmer.mc.version","l":"ServerVersion"},{"p":"com.vk2gpz.elmer.mc.version","l":"VersionUtil"}];updateSearchResults();

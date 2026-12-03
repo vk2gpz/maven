@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.vk2gpz.elmer.script.expr"},{"l":"com.vk2gpz.elmer.script.lisp"},{"l":"com.vk2gpz.elmer.script.lisp.datatype"},{"l":"com.vk2gpz.elmer.script.lisp.environment"},{"l":"com.vk2gpz.elmer.script.lisp.function"}];updateSearchResults();

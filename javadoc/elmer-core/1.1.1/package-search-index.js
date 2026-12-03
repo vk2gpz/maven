@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.vk2gpz.elmer.io"},{"l":"com.vk2gpz.elmer.lang"},{"l":"com.vk2gpz.elmer.reflection"},{"l":"com.vk2gpz.elmer.text"},{"l":"com.vk2gpz.elmer.util"},{"l":"com.vk2gpz.elmer.uuid"}];updateSearchResults();
