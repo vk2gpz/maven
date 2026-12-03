@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-nbt",
+    "version": "2.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-nbt-2.0.0.jar",
+          "url": "elmer-mc-nbt-2.0.0.jar",
+          "size": 93400,
+          "sha512": "5f3a77d68f2967e454c8c3a2416a7a16b7b0aa8f89211ad95fac4e6f826902efb36baf06ed2352eadde8d668a649072d1ff07b870999130aca5ea6be688b794f",
+          "sha256": "d10d060ad29f6438e0a6a6ad3070509df298781b2a8acfd8427d71502064ac05",
+          "sha1": "c7e08818b9987d4e176d3356d4e98c6061d507c4",
+          "md5": "05d21e2610f0aa392b13d65985921b3b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mc-nbt-2.0.0.jar",
+          "url": "elmer-mc-nbt-2.0.0.jar",
+          "size": 93400,
+          "sha512": "5f3a77d68f2967e454c8c3a2416a7a16b7b0aa8f89211ad95fac4e6f826902efb36baf06ed2352eadde8d668a649072d1ff07b870999130aca5ea6be688b794f",
+          "sha256": "d10d060ad29f6438e0a6a6ad3070509df298781b2a8acfd8427d71502064ac05",
+          "sha1": "c7e08818b9987d4e176d3356d4e98c6061d507c4",
+          "md5": "05d21e2610f0aa392b13d65985921b3b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-nbt-2.0.0-javadoc.jar",
+          "url": "elmer-mc-nbt-2.0.0-javadoc.jar",
+          "size": 4242442,
+          "sha512": "1d121daad081f46fb9a2795fc123d4351c4f1bad488c3e979ef21030e0b1f053774310fa16b3e2129301bec96e3301b7dc2ff72b4c562e7b1e58965ac1441ac9",
+          "sha256": "a50e5a34634286d94caed42eb8f0e2247f53f03ea4783f8d2099bd69a48d8d7b",
+          "sha1": "f22c42cfee602e80184dc1e16d2bdaaa17fa5b55",
+          "md5": "82aa359b3047d02660ae04a57aa5d21f"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-db",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-db-1.1.0.jar",
+          "url": "elmer-db-1.1.0.jar",
+          "size": 17935,
+          "sha512": "e700e1970ad391cd0569d85ce33f20a4de0dada69eb0d48a5e8f6638fa109eba44afe2e0f02ce29638b46149599d20944b13af8f540858cfbd6c16e85d7c53cb",
+          "sha256": "20a54652311ebdf86369c7d66c9f886909fc9ba87927213b7f94001c94c5eddd",
+          "sha1": "47599de68512a7946dc88927bdf9432dfcdf2ad3",
+          "md5": "5ce71106764ee58d9749a54393e8852c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-db-1.1.0.jar",
+          "url": "elmer-db-1.1.0.jar",
+          "size": 17935,
+          "sha512": "e700e1970ad391cd0569d85ce33f20a4de0dada69eb0d48a5e8f6638fa109eba44afe2e0f02ce29638b46149599d20944b13af8f540858cfbd6c16e85d7c53cb",
+          "sha256": "20a54652311ebdf86369c7d66c9f886909fc9ba87927213b7f94001c94c5eddd",
+          "sha1": "47599de68512a7946dc88927bdf9432dfcdf2ad3",
+          "md5": "5ce71106764ee58d9749a54393e8852c"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-db-1.1.0-javadoc.jar",
+          "url": "elmer-db-1.1.0-javadoc.jar",
+          "size": 4189987,
+          "sha512": "bd2f9347c5cf09f1310cbaaa9d90f7bbaa90de25f83877ce85b422586cd200567c99e685b5855f4e2cb3152ccbd5152a86aa6163d95f7697c4d217f57055967d",
+          "sha256": "882ad754b1af5098a31714e80923d76bb0b09a1b1b4eedb162d2f6c8d7aae2ae",
+          "sha1": "c453b513f9bc616e7738c41a32f9fcf6e96e15cb",
+          "md5": "e62af68e1719643d23dba6c1dc7c0edd"
+        }
+      ]
+    }
+  ]
+}

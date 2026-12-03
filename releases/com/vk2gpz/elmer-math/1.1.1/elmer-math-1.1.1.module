@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-math",
+    "version": "1.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-math-1.1.1.jar",
+          "url": "elmer-math-1.1.1.jar",
+          "size": 87097,
+          "sha512": "48cf066ab5b023454bf9b068020ee96e8e621f42f3e81ac14d68b5eb3714016ed2e27759b60dd8ef1deb21a2f42784f47b72d3e3b027a726ea49c46396866dc7",
+          "sha256": "69f552afbedc98d25e0509da989df03539bdb8a4a211fe4b5b125f6f7f6c45ed",
+          "sha1": "ccf41c2e9c01a489826c8b6929fc33483000b085",
+          "md5": "85e8f67fe5d8d9494536d73dabb5bcfb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-math-1.1.1.jar",
+          "url": "elmer-math-1.1.1.jar",
+          "size": 87097,
+          "sha512": "48cf066ab5b023454bf9b068020ee96e8e621f42f3e81ac14d68b5eb3714016ed2e27759b60dd8ef1deb21a2f42784f47b72d3e3b027a726ea49c46396866dc7",
+          "sha256": "69f552afbedc98d25e0509da989df03539bdb8a4a211fe4b5b125f6f7f6c45ed",
+          "sha1": "ccf41c2e9c01a489826c8b6929fc33483000b085",
+          "md5": "85e8f67fe5d8d9494536d73dabb5bcfb"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-math-1.1.1-javadoc.jar",
+          "url": "elmer-math-1.1.1-javadoc.jar",
+          "size": 4304234,
+          "sha512": "66e6ef264f1e0ed2eeb12c721541ca3d6aff4028c9cc4da80246aa0bc3c1d137cc4437dad2f110ff28ed0dd11c2c6f7d0b7bb0cadbc0ba30a936aaa831b389b1",
+          "sha256": "0466959a6c6801de18a9bfc737da1e61d6a8d6eeb1c554befc5e0ad98fe828bd",
+          "sha1": "dc909f3b5f172d2ed06e462795756b576de94784",
+          "md5": "e7c8d85fadaeadb17bc7252a419860a8"
+        }
+      ]
+    }
+  ]
+}

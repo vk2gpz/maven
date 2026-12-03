@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-block",
+    "version": "2.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-block-2.0.0.jar",
+          "url": "elmer-mc-block-2.0.0.jar",
+          "size": 58545,
+          "sha512": "68816de517f7f32e392d79231dad5bcb8e0ad92690a0d9400d09c4a937a0e3f61bf9649fe1b0f1a2cc4ccbea62809810970fc6855b2f51803dff943e0ec10164",
+          "sha256": "f2e52b4ca20646e41d7c9ab3add47a52f9d05298229c2b06f483a7b0c0c1d383",
+          "sha1": "c82bbd677a721fafaede1c73ba9299b18b726d4b",
+          "md5": "31f7a085bb9fbaaada8fbf40036d7fa0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-version",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-reflect",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-material",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-nbt",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-math",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mc-block-2.0.0.jar",
+          "url": "elmer-mc-block-2.0.0.jar",
+          "size": 58545,
+          "sha512": "68816de517f7f32e392d79231dad5bcb8e0ad92690a0d9400d09c4a937a0e3f61bf9649fe1b0f1a2cc4ccbea62809810970fc6855b2f51803dff943e0ec10164",
+          "sha256": "f2e52b4ca20646e41d7c9ab3add47a52f9d05298229c2b06f483a7b0c0c1d383",
+          "sha1": "c82bbd677a721fafaede1c73ba9299b18b726d4b",
+          "md5": "31f7a085bb9fbaaada8fbf40036d7fa0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-block-2.0.0-javadoc.jar",
+          "url": "elmer-mc-block-2.0.0-javadoc.jar",
+          "size": 4189626,
+          "sha512": "c99ddb79e77fe2f756bed4b0ab1ddf56aa0271d7ff82ed2f0cbcdbe76287639a5da01fe111583a0bed5703e4b1471e22c1833b17b9ead6ed813e508208d4082e",
+          "sha256": "a85949868f5726735720e3fb634c7cdb49117355121ea829b7286701658919fa",
+          "sha1": "d3c61e4f6331e149b0094bd4fdcfc3a9bde887c5",
+          "md5": "6f211852380ecbe8b916e53f9333f337"
+        }
+      ]
+    }
+  ]
+}

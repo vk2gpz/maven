@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-schedule",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-schedule-1.0.1.jar",
+          "url": "elmer-mc-schedule-1.0.1.jar",
+          "size": 12278,
+          "sha512": "010d03b40765ffb8a413acc4c4afafcb32de2120ab35378400b10e944303c3f4065312527baa9560629665449172a39cfb5719930fc5c24e6464358fce86f0e5",
+          "sha256": "7cc9459e6d5a3fc85044b1836c0e82b9e1657ba93e348bb7d5708a53170b65de",
+          "sha1": "099ef66a64907a6e8d1e3a8c6a3acb32b1472323",
+          "md5": "5b4401fcdd6d4e0b40230d183ba1d2ff"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mc-schedule-1.0.1.jar",
+          "url": "elmer-mc-schedule-1.0.1.jar",
+          "size": 12278,
+          "sha512": "010d03b40765ffb8a413acc4c4afafcb32de2120ab35378400b10e944303c3f4065312527baa9560629665449172a39cfb5719930fc5c24e6464358fce86f0e5",
+          "sha256": "7cc9459e6d5a3fc85044b1836c0e82b9e1657ba93e348bb7d5708a53170b65de",
+          "sha1": "099ef66a64907a6e8d1e3a8c6a3acb32b1472323",
+          "md5": "5b4401fcdd6d4e0b40230d183ba1d2ff"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-schedule-1.0.1-javadoc.jar",
+          "url": "elmer-mc-schedule-1.0.1-javadoc.jar",
+          "size": 4168581,
+          "sha512": "45fd429b78410103a1bb4447a5cfd638353726f02d7ebc62cfb0aa30df74912d24bf3a43f79e1ccb0bbedf514fe4e06ded7524a9a982ee242cb67ae55744989e",
+          "sha256": "d07ed1e789baf5bb223bd70d7ae070d36a1102d8740f6c3cdca6c010c4334197",
+          "sha1": "90e09052b4550374b8e0cddbcc0ac2357ed17610",
+          "md5": "dc1a1b65dbd3182c5581c3cbbb451fff"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mongo",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-db",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.mongodb",
+          "module": "mongo-java-driver",
+          "version": {
+            "requires": "3.12.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mongo-1.1.0.jar",
+          "url": "elmer-mongo-1.1.0.jar",
+          "size": 5593,
+          "sha512": "c2a9ea805b5d884ef5217c591da47c4fd3308cba950d078760b041f7070039bdb92b6d0c2d2ac794e59259d770fa6b526fad2c485a6c4b6a8f635f038c4a5b4c",
+          "sha256": "9cd8aa14bce3f6d6dd14b3ff1af71d7ca573871b5758e81de8ca095f8680b54c",
+          "sha1": "df5ed4f14e1221c00270d7185b763e9ac30b30f8",
+          "md5": "33d8ec11afa1994caf6080fcc1182a4a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-db",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.mongodb",
+          "module": "mongo-java-driver",
+          "version": {
+            "requires": "3.12.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mongo-1.1.0.jar",
+          "url": "elmer-mongo-1.1.0.jar",
+          "size": 5593,
+          "sha512": "c2a9ea805b5d884ef5217c591da47c4fd3308cba950d078760b041f7070039bdb92b6d0c2d2ac794e59259d770fa6b526fad2c485a6c4b6a8f635f038c4a5b4c",
+          "sha256": "9cd8aa14bce3f6d6dd14b3ff1af71d7ca573871b5758e81de8ca095f8680b54c",
+          "sha1": "df5ed4f14e1221c00270d7185b763e9ac30b30f8",
+          "md5": "33d8ec11afa1994caf6080fcc1182a4a"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mongo-1.1.0-javadoc.jar",
+          "url": "elmer-mongo-1.1.0-javadoc.jar",
+          "size": 4152419,
+          "sha512": "6a232e35f6053351605c98bcc17fb10fd336eecea96d94f586af1263d877b1019c3bebb2fd10855e6be009ab46105a1599775b63e66aa96957786117623d0496",
+          "sha256": "f3aefb12cf6382f09d0dcbf7ae39fe4164a77982dfbbf46d6b43b887557e6509",
+          "sha1": "91380d26fafa9eb159c8678ad017566d6d5bff9a",
+          "md5": "bcedfbb6595079c7ce618bf513d45a5e"
+        }
+      ]
+    }
+  ]
+}

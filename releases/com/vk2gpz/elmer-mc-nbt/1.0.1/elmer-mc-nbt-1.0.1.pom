@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- This module was also published with a richer model, Gradle metadata,  -->
+  <!-- which should be used instead. Do not delete the following line which  -->
+  <!-- is to indicate to Gradle or any Gradle module metadata file consumer  -->
+  <!-- that they should prefer consuming it instead. -->
+  <!-- do_not_remove: published-with-gradle-metadata -->
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.vk2gpz</groupId>
+  <artifactId>elmer-mc-nbt</artifactId>
+  <version>1.0.1</version>
+  <name>elmer-mc-nbt</name>
+  <description>NBT read/write for items, blocks and entities across Minecraft server versions</description>
+  <url>https://repo.vk2gpz.com</url>
+  <developers>
+    <developer>
+      <id>vk2gpz</id>
+      <name>vk2gpz</name>
+      <url>https://github.com/vk2gpz</url>
+    </developer>
+  </developers>
+  <dependencies>
+    <dependency>
+      <groupId>com.vk2gpz</groupId>
+      <artifactId>elmer-mc-reflect</artifactId>
+      <version>1.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.vk2gpz</groupId>
+      <artifactId>elmer-mc-version</artifactId>
+      <version>1.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.vk2gpz</groupId>
+      <artifactId>elmer-core</artifactId>
+      <version>1.0.0</version>
+      <scope>runtime</scope>
+    </dependency>
+  </dependencies>
+</project>

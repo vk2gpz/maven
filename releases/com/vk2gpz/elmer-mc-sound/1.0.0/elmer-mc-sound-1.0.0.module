@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-sound",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-sound-1.0.0.jar",
+          "url": "elmer-mc-sound-1.0.0.jar",
+          "size": 25559,
+          "sha512": "f0bb4506a3f4c180580ffedcf0c03d81f610eb7c9bdb293af1c1089558d19bb8b11c7f63fa6a408d82edeeaca9da7716db6ede3d0277a339e4afd83b595a2c67",
+          "sha256": "6767e27d79d479cfef7aa769ce4ed9807b77edc92be2fbc2c74dd8125f96a5d3",
+          "sha1": "de7e6be35fbc79a2fd06c2c378ded954a9d2f67b",
+          "md5": "e2e15a79e3c953393f5df482c7e12b0d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-sound-1.0.0.jar",
+          "url": "elmer-mc-sound-1.0.0.jar",
+          "size": 25559,
+          "sha512": "f0bb4506a3f4c180580ffedcf0c03d81f610eb7c9bdb293af1c1089558d19bb8b11c7f63fa6a408d82edeeaca9da7716db6ede3d0277a339e4afd83b595a2c67",
+          "sha256": "6767e27d79d479cfef7aa769ce4ed9807b77edc92be2fbc2c74dd8125f96a5d3",
+          "sha1": "de7e6be35fbc79a2fd06c2c378ded954a9d2f67b",
+          "md5": "e2e15a79e3c953393f5df482c7e12b0d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-sound-1.0.0-javadoc.jar",
+          "url": "elmer-mc-sound-1.0.0-javadoc.jar",
+          "size": 4178005,
+          "sha512": "ab333e48f26a9e860e5cab1388cefe0f135bca91ce65a7fcc440850d40134f9089a53b6bb0bc1a2117f4ad867d60bad18ffe2b7b564fe2367bfee2e83cc570ce",
+          "sha256": "bbbf328a7753dd0767d837a5f08781283a449076d0f689cd9c6c7433acac46f2",
+          "sha1": "6ff1116c0c6edeca79ee0a1d76d5f63017fa5f09",
+          "md5": "6055b19e9d544924d0a437527f32747d"
+        }
+      ]
+    }
+  ]
+}

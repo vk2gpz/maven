@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-discord",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.discord4j",
+          "module": "discord4j-core",
+          "version": {
+            "requires": "3.3.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-discord-1.1.0.jar",
+          "url": "elmer-discord-1.1.0.jar",
+          "size": 1133,
+          "sha512": "99007a02d6bbbf4c2318b7cbd1c7caea8ab3197c8bda861bf6b26978ccb565be5db81f238a13be6ad7d574fc955edadfd613f729035152fb863fc0b5a70aa9ee",
+          "sha256": "dbfd8e617e35bb1050b5758aea9674dbb1dbbb3c9cd40404708ae0d44adcde62",
+          "sha1": "cc6eddbcdd2660e528b3ee549b59c80b1bec3275",
+          "md5": "2872339c0048fa61d3c4d044fa88a25e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.discord4j",
+          "module": "discord4j-core",
+          "version": {
+            "requires": "3.3.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-discord-1.1.0.jar",
+          "url": "elmer-discord-1.1.0.jar",
+          "size": 1133,
+          "sha512": "99007a02d6bbbf4c2318b7cbd1c7caea8ab3197c8bda861bf6b26978ccb565be5db81f238a13be6ad7d574fc955edadfd613f729035152fb863fc0b5a70aa9ee",
+          "sha256": "dbfd8e617e35bb1050b5758aea9674dbb1dbbb3c9cd40404708ae0d44adcde62",
+          "sha1": "cc6eddbcdd2660e528b3ee549b59c80b1bec3275",
+          "md5": "2872339c0048fa61d3c4d044fa88a25e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-discord-1.1.0-javadoc.jar",
+          "url": "elmer-discord-1.1.0-javadoc.jar",
+          "size": 4140363,
+          "sha512": "b384b014a6dcf232a972b04662919324b495cb117f6693bf69a15bc4b3ef9d1b240ddba7820d92ce8dfbd56bda05cc9cb46001958e06df8fe4ce0167a7ce9412",
+          "sha256": "004a6a544b64982d33b9a8e0d0af404bc08b2088ba74cb47b7dd7255daa30e43",
+          "sha1": "3ea63ed7894cde9fdbc0a41caf652a969fb04660",
+          "md5": "738c98a6583ce0b43ca31a18e08f1daf"
+        }
+      ]
+    }
+  ]
+}
