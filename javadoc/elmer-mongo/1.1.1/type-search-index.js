@@ -1,1 +1,0 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.vk2gpz.elmer.db.mongo","l":"MongoDB"},{"p":"com.vk2gpz.elmer.db.mongo","l":"MongoManager"},{"p":"com.vk2gpz.elmer.db.mongo","l":"MongoQuery"}];updateSearchResults();

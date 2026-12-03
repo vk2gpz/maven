@@ -2,8 +2,8 @@
 """Regenerate the package list and the javadoc pages of the vk2gpz Maven repository.
 
 Run from anywhere: python3 tools/update_site.py
-- unpacks each version's *-javadoc.jar into javadoc/<artifact>/<version>/
-- writes javadoc/<artifact>/index.html (redirects to the latest version) and javadoc/index.html
+- unpacks the latest deployed version's *-javadoc.jar into javadoc/<artifact>/ (older versions are not kept)
+- writes javadoc/index.html, a list of all packages
 - rewrites the package table between the <!-- packages:start --> and <!-- packages:end --> markers
   in README.md and index.html
 
@@ -64,7 +64,9 @@ def scan():
             packages.append(dict(group=group, artifact=artifact, repo=repo, dir=meta.parent,
                                  versions=versions, latest=latest,
                                  description=pom_description(poms[-1]) if poms else ''))
-    return sorted(packages, key=lambda p: (p['repo'] != 'releases', p['artifact']))
+    packages.sort(key=lambda p: (p['repo'] != 'releases', p['artifact']))
+    seen = set()  # an artifact with releases is listed once, by its latest release; snapshots only otherwise
+    return [p for p in packages if not (p['artifact'] in seen or seen.add(p['artifact']))]
 
 
 def javadoc_jar(pkg, version):
@@ -90,55 +92,40 @@ def unpack(jar, dest):
     tmp.rename(dest)
 
 
-def redirect(path, url):
-    path.write_text(f'<!doctype html><meta charset="utf-8"><title>Redirecting</title>'
-                    f'<meta http-equiv="refresh" content="0; url={url}"><link rel="canonical" href="{url}">'
-                    f'<a href="{url}">{url}</a>\n')
-
-
 def build_javadoc(packages):
-    """Unpacks javadoc jars; returns {artifact: [versions with javadoc]}. Releases are unpacked once,
-    snapshots every run. Folders of versions that no longer exist are removed."""
-    available = {}
-    keep = set()
+    """Unpacks the latest deployed javadoc of each package into javadoc/<artifact>/, replacing the one there.
+    Returns {artifact: version}. Javadoc of packages no longer in the repo is removed."""
+    docs = {}
     for pkg in packages:
         a = pkg['artifact']
-        for v in pkg['versions']:
+        # the latest version, or the newest one that has a javadoc jar
+        for v in [pkg['latest']] + list(reversed(pkg['versions'])):
             jar = javadoc_jar(pkg, v)
-            if not jar:
-                continue
-            dest = JAVADOC / a / v
-            stamp = dest / '.source-jar'
-            if not (dest.is_dir() and stamp.exists() and stamp.read_text() == jar.name):
-                unpack(jar, dest)
-                stamp.write_text(jar.name)
-            available.setdefault(a, []).append(v)
-            keep.add(dest)
-        if a in available:
-            v = pkg['latest'] if pkg['latest'] in available[a] else available[a][-1]
-            redirect(JAVADOC / a / 'index.html', f'{v}/index.html')
-    if JAVADOC.is_dir():  # drop javadoc of versions or artifacts no longer in the repo
-        for d in JAVADOC.iterdir():
-            if d.is_dir() and d.name not in available:
-                shutil.rmtree(d)
-            elif d.is_dir():
-                for v in d.iterdir():
-                    if v.is_dir() and v not in keep:
-                        shutil.rmtree(v)
-    return available
+            if jar:
+                break
+        else:
+            continue
+        dest = JAVADOC / a
+        stamp = dest / '.source-jar'
+        if not (stamp.exists() and stamp.read_text() == jar.name):
+            unpack(jar, dest)
+            stamp.write_text(jar.name)
+        docs[a] = v
+    for d in JAVADOC.iterdir():
+        if d.is_dir() and d.name not in docs:
+            shutil.rmtree(d)
+    return docs
 
 
 def markdown_table(packages, docs):
-    rows = ['| Package | Latest | Description | Javadoc | All versions |', '|---|---|---|---|---|']
+    rows = ['| Package | Latest | Description | Javadoc |', '|---|---|---|---|']
     for p in packages:
         a = p['artifact']
         coord = f"`{p['group']}:{a}:{p['latest']}`"
-        jd = f'[latest]({SITE}/javadoc/{a}/)' if a in docs else '—'
-        allv = ', '.join(f'[{v}]({SITE}/javadoc/{a}/{v}/)' if v in docs.get(a, []) else v
-                         for v in reversed(p['versions']))
+        jd = f'[{docs[a]}]({SITE}/javadoc/{a}/)' if a in docs else '—'
         desc = p['description'].replace('|', '\\|')
         latest = p['latest'] + (' (snapshot)' if p['repo'] == 'snapshots' else '')
-        rows.append(f'| **{a}**<br>{coord} | {latest} | {desc} | {jd} | {allv} |')
+        rows.append(f'| **{a}**<br>{coord} | {latest} | {desc} | {jd} |')
     return '\n'.join(rows)
 
 
@@ -147,11 +134,10 @@ def html_table(packages, docs, prefix):
     rows = ['<table>', '<tr><th>Package</th><th>Latest</th><th>Description</th><th>Javadoc</th></tr>']
     for p in packages:
         a = p['artifact']
-        versions = ' '.join(f'<a href="{prefix}{e(a)}/{e(v)}/">{e(v)}</a>' if v in docs.get(a, []) else e(v)
-                            for v in reversed(p['versions']))
+        jd = f'<a href="{prefix}{e(a)}/">{e(docs[a])}</a>' if a in docs else '—'
         rows.append(f"<tr><td><b>{e(a)}</b><br><code>{e(p['group'])}:{e(a)}:{e(p['latest'])}</code></td>"
                     f"<td>{e(p['latest'])}{' (snapshot)' if p['repo'] == 'snapshots' else ''}</td>"
-                    f"<td>{e(p['description'])}</td><td>{versions or '—'}</td></tr>")
+                    f"<td>{e(p['description'])}</td><td>{jd}</td></tr>")
     rows.append('</table>')
     return '\n'.join(rows)
 
@@ -185,7 +171,7 @@ def main():
         f'{html_table(packages, docs, "")}\n</body></html>\n')
     replace_between(ROOT / 'README.md', markdown_table(packages, docs))
     replace_between(ROOT / 'index.html', html_table(packages, docs, 'javadoc/'))
-    print(f'{len(packages)} packages, javadoc for {sum(map(len, docs.values()))} versions')
+    print(f'{len(packages)} packages, javadoc for {len(docs)}')
 
 
 if __name__ == '__main__':

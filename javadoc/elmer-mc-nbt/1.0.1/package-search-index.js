@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.vk2gpz.elmer.mc.api.nbt"},{"l":"com.vk2gpz.elmer.mc.api.nbt.tag"},{"l":"com.vk2gpz.elmer.mc.nbt"}];updateSearchResults();

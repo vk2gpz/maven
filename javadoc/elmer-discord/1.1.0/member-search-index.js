@@ -1,1 +1,0 @@
-memberSearchIndex = [{"p":"com.vk2gpz.elmer.discord","c":"DiscordUtil","l":"DiscordUtil()","u":"%3Cinit%3E()","k":"3"}];updateSearchResults();

@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.vk2gpz.elmer.db"},{"l":"com.vk2gpz.elmer.db.sql"}];updateSearchResults();
