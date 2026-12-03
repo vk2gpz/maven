@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-nms",
+    "version": "2.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-nms-2.1.0.jar",
+          "url": "elmer-mc-nms-2.1.0.jar",
+          "size": 10810,
+          "sha512": "321b7c932a86990ca568a910d667a7d0debb081a1d99381a6ad6bfb6b086038dac7b4d5deac950752718ad3fa55627dbf7c12fea4910246f721b9b6c7fa92603",
+          "sha256": "631b7a4640532dab2eca52ffb666ec9c491c7fdf491a43258db8e63448b4bea9",
+          "sha1": "3b916c8a57a1f5860b7491663ff1a037500e7d2c",
+          "md5": "d54a1a590d58167565210f71bd55254f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-nms-2.1.0.jar",
+          "url": "elmer-mc-nms-2.1.0.jar",
+          "size": 10810,
+          "sha512": "321b7c932a86990ca568a910d667a7d0debb081a1d99381a6ad6bfb6b086038dac7b4d5deac950752718ad3fa55627dbf7c12fea4910246f721b9b6c7fa92603",
+          "sha256": "631b7a4640532dab2eca52ffb666ec9c491c7fdf491a43258db8e63448b4bea9",
+          "sha1": "3b916c8a57a1f5860b7491663ff1a037500e7d2c",
+          "md5": "d54a1a590d58167565210f71bd55254f"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-nms-2.1.0-javadoc.jar",
+          "url": "elmer-mc-nms-2.1.0-javadoc.jar",
+          "size": 4142803,
+          "sha512": "24fa48f3d7546a5ea30ff1d3d656aec83db5cd45a6cf00dffa1c606f88d60127d1d0e3c797137b6ca03078e1d03f205aaa76e840e3dc2c1462fb289820b1a0ea",
+          "sha256": "61ed6d4feff0e5b6b157e98f33f2f8344aae5cd2aef316a6f96690bebf599817",
+          "sha1": "344c40de35571a792306f9d94e2b31a634864c28",
+          "md5": "b4e4ec70a51884d8cbb9481cdaabf0ae"
+        }
+      ]
+    }
+  ]
+}
