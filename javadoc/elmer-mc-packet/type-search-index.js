@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.vk2gpz.elmer.mc.packet","l":"Laser"},{"p":"com.vk2gpz.elmer.mc.packet","l":"PacketUtil"}];updateSearchResults();
