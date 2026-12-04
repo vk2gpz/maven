@@ -15,13 +15,13 @@ All packages are in the group `com.vk2gpz`. The javadoc link opens the javadoc o
 <!-- packages:start -->
 | Package | Latest | Description | Javadoc |
 |---|---|---|---|
-| **elmer-classloader**<br>`com.vk2gpz:elmer-classloader:1.1.1` | 1.1.1 | elmer classloader (optional): custom class loaders, class-file parser and jar utilities | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-classloader/) |
-| **elmer-core**<br>`com.vk2gpz:elmer-core:1.1.1` | 1.1.1 | elmer core: text, lang, reflection, io and other general utilities | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-core/) |
-| **elmer-db**<br>`com.vk2gpz:elmer-db:1.1.1` | 1.1.1 | elmer db: JDBC helpers for MySQL, MariaDB and SQLite | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-db/) |
-| **elmer-debug**<br>`com.vk2gpz:elmer-debug:1.1.1` | 1.1.1 | elmer debug: debug keys (DebugHandler) and coloured console logging | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-debug/) |
-| **elmer-desktop**<br>`com.vk2gpz:elmer-desktop:1.1.1` | 1.1.1 | elmer desktop: AWT/Swing parts (JavaBean math components from JBeans, Lisp console window) | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-desktop/) |
-| **elmer-discord**<br>`com.vk2gpz:elmer-discord:1.1.1` | 1.1.1 | elmer discord (optional): Discord4J helpers | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-discord/) |
-| **elmer-math**<br>`com.vk2gpz:elmer-math:1.1.1` | 1.1.1 | elmer math: numerical methods, statistics, and geometry | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-math/) |
+| **elmer-classloader**<br>`com.vk2gpz:elmer-classloader:1.1.2` | 1.1.2 | elmer classloader (optional): custom class loaders, class-file parser and jar utilities | [1.1.2](https://repo.vk2gpz.com/javadoc/elmer-classloader/) |
+| **elmer-core**<br>`com.vk2gpz:elmer-core:1.1.2` | 1.1.2 | elmer core: text, lang, reflection, io and other general utilities | [1.1.2](https://repo.vk2gpz.com/javadoc/elmer-core/) |
+| **elmer-db**<br>`com.vk2gpz:elmer-db:1.1.2` | 1.1.2 | elmer db: JDBC helpers for MySQL, MariaDB and SQLite | [1.1.2](https://repo.vk2gpz.com/javadoc/elmer-db/) |
+| **elmer-debug**<br>`com.vk2gpz:elmer-debug:1.1.2` | 1.1.2 | elmer debug: debug keys (DebugHandler) and coloured console logging | [1.1.2](https://repo.vk2gpz.com/javadoc/elmer-debug/) |
+| **elmer-desktop**<br>`com.vk2gpz:elmer-desktop:1.1.2` | 1.1.2 | elmer desktop: AWT/Swing parts (JavaBean math components from JBeans, Lisp console window) | [1.1.2](https://repo.vk2gpz.com/javadoc/elmer-desktop/) |
+| **elmer-discord**<br>`com.vk2gpz:elmer-discord:1.1.2` | 1.1.2 | elmer discord (optional): Discord4J helpers | [1.1.2](https://repo.vk2gpz.com/javadoc/elmer-discord/) |
+| **elmer-math**<br>`com.vk2gpz:elmer-math:1.1.2` | 1.1.2 | elmer math: numerical methods, statistics, and geometry | [1.1.2](https://repo.vk2gpz.com/javadoc/elmer-math/) |
 | **elmer-mc-block**<br>`com.vk2gpz:elmer-mc-block:2.0.1` | 2.0.1 | Block, sign and block-break utilities across Minecraft server versions | [2.0.1](https://repo.vk2gpz.com/javadoc/elmer-mc-block/) |
 | **elmer-mc-common**<br>`com.vk2gpz:elmer-mc-common:1.0.1` | 1.0.1 | Color and format codes and legacy names shared by the elmer-mc modules | [1.0.1](https://repo.vk2gpz.com/javadoc/elmer-mc-common/) |
 | **elmer-mc-enchantment**<br>`com.vk2gpz:elmer-mc-enchantment:1.0.0` | 1.0.0 | Enchantments across Minecraft server versions | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-enchantment/) |
@@ -40,8 +40,8 @@ All packages are in the group `com.vk2gpz`. The javadoc link opens the javadoc o
 | **elmer-mc-schedule**<br>`com.vk2gpz:elmer-mc-schedule:1.0.2` | 1.0.2 | Task scheduling for Bukkit, Paper and Folia servers | [1.0.2](https://repo.vk2gpz.com/javadoc/elmer-mc-schedule/) |
 | **elmer-mc-sound**<br>`com.vk2gpz:elmer-mc-sound:1.0.0` | 1.0.0 | Sound lookup by name across Minecraft server versions, with legacy sound name aliases | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-sound/) |
 | **elmer-mc-version**<br>`com.vk2gpz:elmer-mc-version:1.0.1` | 1.0.1 | Minecraft server version detection and comparison | [1.0.1](https://repo.vk2gpz.com/javadoc/elmer-mc-version/) |
-| **elmer-mongo**<br>`com.vk2gpz:elmer-mongo:1.1.1` | 1.1.1 | elmer mongo (optional): helpers for the legacy MongoDB Java driver | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-mongo/) |
-| **elmer-script**<br>`com.vk2gpz:elmer-script:1.1.1` | 1.1.1 | elmer script: a small Lisp interpreter and a boolean expression evaluator (built on Javaluator) | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-script/) |
+| **elmer-mongo**<br>`com.vk2gpz:elmer-mongo:1.1.2` | 1.1.2 | elmer mongo (optional): helpers for the legacy MongoDB Java driver | [1.1.2](https://repo.vk2gpz.com/javadoc/elmer-mongo/) |
+| **elmer-script**<br>`com.vk2gpz:elmer-script:1.1.2` | 1.1.2 | elmer script: a small Lisp interpreter and a boolean expression evaluator (built on Javaluator) | [1.1.2](https://repo.vk2gpz.com/javadoc/elmer-script/) |
 <!-- packages:end -->
 
 ## Using it

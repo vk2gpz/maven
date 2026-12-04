@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.vk2gpz.elmer.lang.loader"},{"l":"com.vk2gpz.elmer.net"},{"l":"com.vk2gpz.elmer.util.jar"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.vk2gpz.elmer.lang.loader"},{"l":"com.vk2gpz.elmer.net"},{"l":"com.vk2gpz.elmer.util.jar"}];updateSearchResults();
