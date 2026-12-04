@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-plugin",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-plugin-1.0.0.jar",
+          "url": "elmer-mc-plugin-1.0.0.jar",
+          "size": 61361,
+          "sha512": "db9ddd6c804f9f7fd9db9a70d3e2b5fca76fb5f9d21bbc5e1c48687f3ffd646268849f2b56e57e5c521152ebe22d436e293e50cd800dc11594d031c082bd27f6",
+          "sha256": "076d325b6aa3507bfeef2e118b786b4c6e7728fb4fd12eee7ef45882a24bae92",
+          "sha1": "08bdbce37b1569b74ed561f9e832ede21f3b8241",
+          "md5": "3c691b175855641e6471d2ea56713a38"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-common",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-version",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-reflect",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-schedule",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-sound",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-packet",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-legacy",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mc-plugin-1.0.0.jar",
+          "url": "elmer-mc-plugin-1.0.0.jar",
+          "size": 61361,
+          "sha512": "db9ddd6c804f9f7fd9db9a70d3e2b5fca76fb5f9d21bbc5e1c48687f3ffd646268849f2b56e57e5c521152ebe22d436e293e50cd800dc11594d031c082bd27f6",
+          "sha256": "076d325b6aa3507bfeef2e118b786b4c6e7728fb4fd12eee7ef45882a24bae92",
+          "sha1": "08bdbce37b1569b74ed561f9e832ede21f3b8241",
+          "md5": "3c691b175855641e6471d2ea56713a38"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-plugin-1.0.0-javadoc.jar",
+          "url": "elmer-mc-plugin-1.0.0-javadoc.jar",
+          "size": 4230323,
+          "sha512": "b610b34779efa05e1ecc5ec4b4890258abd55923e52bd01f9f1f1ea875175295d7268e4e9f6df0fa3f8a96e62021b6b046b4349d30f974416972434fe73f03b2",
+          "sha256": "475623f3336f2b0d47a7928c10b487f26c6cd8c0a17863e2eac481f89c216d4f",
+          "sha1": "abe777a1fef842a7c138991e6b874592d54b52a0",
+          "md5": "7551b9331aa57306d4ee3c0736804cc6"
+        }
+      ]
+    }
+  ]
+}
