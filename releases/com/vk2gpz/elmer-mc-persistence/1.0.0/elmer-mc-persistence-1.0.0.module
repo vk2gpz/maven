@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-persistence",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-persistence-1.0.0.jar",
+          "url": "elmer-mc-persistence-1.0.0.jar",
+          "size": 48028,
+          "sha512": "4391be43652b9a3be64e26f32708dca3b71558bba18a430743e7f7bf379a6795d476cfa8bb86bb7ed55f34221466d89fb84442978afbc8811ae7945e15bc6626",
+          "sha256": "804b0bd432a6685d704d78ab7cdd985754920fd45735c96548fe38729a24cfd2",
+          "sha1": "e8a446dca5765ce5c3d4dba07e0bb9ad6e46dd62",
+          "md5": "c76a762139fe8b6bfdbed326dc0a9687"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-common",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-version",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-reflect",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-nbt",
+          "version": {
+            "requires": "3.2.0"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-legacy",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mc-persistence-1.0.0.jar",
+          "url": "elmer-mc-persistence-1.0.0.jar",
+          "size": 48028,
+          "sha512": "4391be43652b9a3be64e26f32708dca3b71558bba18a430743e7f7bf379a6795d476cfa8bb86bb7ed55f34221466d89fb84442978afbc8811ae7945e15bc6626",
+          "sha256": "804b0bd432a6685d704d78ab7cdd985754920fd45735c96548fe38729a24cfd2",
+          "sha1": "e8a446dca5765ce5c3d4dba07e0bb9ad6e46dd62",
+          "md5": "c76a762139fe8b6bfdbed326dc0a9687"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-persistence-1.0.0-javadoc.jar",
+          "url": "elmer-mc-persistence-1.0.0-javadoc.jar",
+          "size": 4191936,
+          "sha512": "b0b1d2e9155425adf74f26417d10797a36d683b97f1daf5eedcd402371588aa38239596a3395f0ce82301bbab59e251b85d0371eaeca5fb3df8fe5a3b979e976",
+          "sha256": "dde83e9897abdf1d2315e2e9dc3e5001d765aead476722f5b831a4ba2e40c5de",
+          "sha1": "dbdf9e986451d8011f09702cee009fe7abda486d",
+          "md5": "cde67611eda8398dfe906b29eac12b0f"
+        }
+      ]
+    }
+  ]
+}
