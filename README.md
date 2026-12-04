@@ -34,6 +34,7 @@ All packages are in the group `com.vk2gpz`. The javadoc link opens the javadoc o
 | **elmer-mc-nms**<br>`com.vk2gpz:elmer-mc-nms:2.1.0` | 2.1.0 | Minecraft server internals (NMS) across server versions | [2.1.0](https://repo.vk2gpz.com/javadoc/elmer-mc-nms/) |
 | **elmer-mc-packet**<br>`com.vk2gpz:elmer-mc-packet:1.0.0` | 1.0.0 | Packets, action bars, titles and JSON messages across Minecraft server versions | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-packet/) |
 | **elmer-mc-persistence**<br>`com.vk2gpz:elmer-mc-persistence:1.0.1` | 1.0.1 | Persistent data across Minecraft server versions | [1.0.1](https://repo.vk2gpz.com/javadoc/elmer-mc-persistence/) |
+| **elmer-mc-plugin**<br>`com.vk2gpz:elmer-mc-plugin:1.0.0` | 1.0.0 | Plugin, command, config and listener scaffolding for Minecraft plugins | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-plugin/) |
 | **elmer-mc-reflect**<br>`com.vk2gpz:elmer-mc-reflect:1.0.3` | 1.0.3 | Reflection helpers for NMS and CraftBukkit across Minecraft server versions | [1.0.3](https://repo.vk2gpz.com/javadoc/elmer-mc-reflect/) |
 | **elmer-mc-schedule**<br>`com.vk2gpz:elmer-mc-schedule:1.0.2` | 1.0.2 | Task scheduling for Bukkit, Paper and Folia servers | [1.0.2](https://repo.vk2gpz.com/javadoc/elmer-mc-schedule/) |
 | **elmer-mc-sound**<br>`com.vk2gpz:elmer-mc-sound:1.0.0` | 1.0.0 | Sound lookup by name across Minecraft server versions, with legacy sound name aliases | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-sound/) |

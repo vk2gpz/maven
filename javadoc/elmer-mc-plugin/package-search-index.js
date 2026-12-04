@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.vk2gpz.elmer.mc.chat"},{"l":"com.vk2gpz.elmer.mc.command"},{"l":"com.vk2gpz.elmer.mc.config"},{"l":"com.vk2gpz.elmer.mc.event"},{"l":"com.vk2gpz.elmer.mc.papi"},{"l":"com.vk2gpz.elmer.mc.plugin"}];updateSearchResults();
