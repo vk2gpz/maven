@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-particle",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-particle-1.0.0.jar",
+          "url": "elmer-mc-particle-1.0.0.jar",
+          "size": 29758,
+          "sha512": "4ddb93d512bb8e6398730fe548563f6759bb110a29ba2150ae4a8e8b55abc434a50d19fc35c90ea1f6f55637e9ccbd89e59da5402a2f7ae72988d1e446ee85c4",
+          "sha256": "a25c64085c6e0752e0e7956855985164610d4bbdaed8fbece2500c14ca94a377",
+          "sha1": "aa1d607630e532febe7d1c920254daa5f5748d5e",
+          "md5": "50cb4040307e6f5325748a389ea28608"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-particle-1.0.0.jar",
+          "url": "elmer-mc-particle-1.0.0.jar",
+          "size": 29758,
+          "sha512": "4ddb93d512bb8e6398730fe548563f6759bb110a29ba2150ae4a8e8b55abc434a50d19fc35c90ea1f6f55637e9ccbd89e59da5402a2f7ae72988d1e446ee85c4",
+          "sha256": "a25c64085c6e0752e0e7956855985164610d4bbdaed8fbece2500c14ca94a377",
+          "sha1": "aa1d607630e532febe7d1c920254daa5f5748d5e",
+          "md5": "50cb4040307e6f5325748a389ea28608"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-particle-1.0.0-javadoc.jar",
+          "url": "elmer-mc-particle-1.0.0-javadoc.jar",
+          "size": 4187395,
+          "sha512": "c89606c9d4a1c5deea15cc83ff0b42e351b1c1abf04020439fe8ecc255596b00a9e09085724f7c71317c89a4fcfe33ccf4542399eec85e18fa97de0a44d6aa9e",
+          "sha256": "cc7962a593c95d609aec4f7d87d9038736fcbacd541192efca3eb557ef9d5eb8",
+          "sha1": "7eca36deaf752c2016c076af8bb8d5501247f1c6",
+          "md5": "bc95a21c570aaae93e4c03a1622bd8aa"
+        }
+      ]
+    }
+  ]
+}

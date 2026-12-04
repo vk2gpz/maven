@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-hologram",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-hologram-1.0.0.jar",
+          "url": "elmer-mc-hologram-1.0.0.jar",
+          "size": 15262,
+          "sha512": "d4a8ed344c31b58f17c9f3e7dc1e44ba48a8aacd59167a62efd75b470b07fafc67f3f366304d698fcc785ad6e12e0fc61cadddb3a671b3dbdd7edc3824d90cd0",
+          "sha256": "3f65f8a5f88f9534ea938b52afac13ac8ca021dd001a2670ee5d47634ea93f55",
+          "sha1": "3667c0d28ca7721bd5e0fa4d225b866628f4cc69",
+          "md5": "d5274dbe3d03d4f8476f5a0c0f4e90d2"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-reflect",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-packet",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mc-hologram-1.0.0.jar",
+          "url": "elmer-mc-hologram-1.0.0.jar",
+          "size": 15262,
+          "sha512": "d4a8ed344c31b58f17c9f3e7dc1e44ba48a8aacd59167a62efd75b470b07fafc67f3f366304d698fcc785ad6e12e0fc61cadddb3a671b3dbdd7edc3824d90cd0",
+          "sha256": "3f65f8a5f88f9534ea938b52afac13ac8ca021dd001a2670ee5d47634ea93f55",
+          "sha1": "3667c0d28ca7721bd5e0fa4d225b866628f4cc69",
+          "md5": "d5274dbe3d03d4f8476f5a0c0f4e90d2"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-hologram-1.0.0-javadoc.jar",
+          "url": "elmer-mc-hologram-1.0.0-javadoc.jar",
+          "size": 4142868,
+          "sha512": "3f93ed6ed02a0257c2d6987618883c51c09c2a7641c79199bf954eb7d5b6fd3eabdbbdbc897770d3d67ac4c692a033e3460384ca82ff41b56b42817f35b555bf",
+          "sha256": "89da402b0554191323ae3aba8ae2857c2d5260a63e108e57588e821225795569",
+          "sha1": "d243917dcbc02174d6d3d36cdca5b52fdec6e49a",
+          "md5": "e7a97d9287e236b51c7c1502cf9b3a16"
+        }
+      ]
+    }
+  ]
+}

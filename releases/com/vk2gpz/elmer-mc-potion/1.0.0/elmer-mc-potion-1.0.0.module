@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-potion",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-potion-1.0.0.jar",
+          "url": "elmer-mc-potion-1.0.0.jar",
+          "size": 23978,
+          "sha512": "a3471fa2b00169e3c457d40d672ad004a2d8da19a6f3444fcdea92ba0413853232c73c0eb9ad6c7a39d5f2fdc1efaa1fd2a6483ee195fd062ddfff18be2dd2cd",
+          "sha256": "dc1d7e85183c4e90ea9fb26bcdcfa87b179735010e9af38a572d45e213780acd",
+          "sha1": "5c3b5d9556b265a9540ab15ba4cd10009eda8279",
+          "md5": "830077e076399e754da2622d87718a60"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-reflect",
+          "version": {
+            "requires": "1.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mc-potion-1.0.0.jar",
+          "url": "elmer-mc-potion-1.0.0.jar",
+          "size": 23978,
+          "sha512": "a3471fa2b00169e3c457d40d672ad004a2d8da19a6f3444fcdea92ba0413853232c73c0eb9ad6c7a39d5f2fdc1efaa1fd2a6483ee195fd062ddfff18be2dd2cd",
+          "sha256": "dc1d7e85183c4e90ea9fb26bcdcfa87b179735010e9af38a572d45e213780acd",
+          "sha1": "5c3b5d9556b265a9540ab15ba4cd10009eda8279",
+          "md5": "830077e076399e754da2622d87718a60"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-potion-1.0.0-javadoc.jar",
+          "url": "elmer-mc-potion-1.0.0-javadoc.jar",
+          "size": 4167856,
+          "sha512": "c9730ecb7d915d1f00195d34f0828d1bcebf1e72629057b3c3da0a4a5ca43ee786fc6a62340b05ade9db2ed15e9520b79602d77a6f2df4f2b4629dd83789a403",
+          "sha256": "4546cdb672a4983c86d5357bdf292e34434071e02916a55b8c1eb931405186cb",
+          "sha1": "b13a392ef931484a88c0197b4a695865a71cb328",
+          "md5": "69e4f424187c8c1b45771136b45b16c5"
+        }
+      ]
+    }
+  ]
+}
