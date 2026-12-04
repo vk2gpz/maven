@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.vk2gpz.elmer.mc.enchantment","l":"CustomEnchantmentHooks"},{"p":"com.vk2gpz.elmer.mc.enchantment","l":"EnchantmentSlotTypeUtil"},{"p":"com.vk2gpz.elmer.mc.enchantment","l":"EnchantUtil"},{"p":"com.vk2gpz.elmer.mc.enchantment","l":"Rarity","k":"9"}];updateSearchResults();
