@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-debug",
+    "version": "1.1.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-debug-1.1.2.jar",
+          "url": "elmer-debug-1.1.2.jar",
+          "size": 13943,
+          "sha512": "7a517cac2c91b384345e8072b62da7fd5ef9f7d7fa4794968a4b6e3fc49e6ec9320405fb3db7d7a785f948b7dd266bdfb3cf92e96f81d54ec984a403c7fe9d1d",
+          "sha256": "d0ac1016a67a79ffd8984198a706b41743d186edc8b5fe620a4b502aeb924299",
+          "sha1": "980cfde47029d52c59619aa9aaeb65f25c9f96c0",
+          "md5": "058b243d1e601d4db7581c8666d016eb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-debug-1.1.2.jar",
+          "url": "elmer-debug-1.1.2.jar",
+          "size": 13943,
+          "sha512": "7a517cac2c91b384345e8072b62da7fd5ef9f7d7fa4794968a4b6e3fc49e6ec9320405fb3db7d7a785f948b7dd266bdfb3cf92e96f81d54ec984a403c7fe9d1d",
+          "sha256": "d0ac1016a67a79ffd8984198a706b41743d186edc8b5fe620a4b502aeb924299",
+          "sha1": "980cfde47029d52c59619aa9aaeb65f25c9f96c0",
+          "md5": "058b243d1e601d4db7581c8666d016eb"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-debug-1.1.2-javadoc.jar",
+          "url": "elmer-debug-1.1.2-javadoc.jar",
+          "size": 101987,
+          "sha512": "7f21856bc37f63995ef18a10e96ebbadcfe1f629bff06799c45b859517445c55689b80c5c3d9ac5e2a89c320d3677cacbf6b9674bcd0ab99a7ce474001abe6fb",
+          "sha256": "d9d77704fefca5367c0eb9444001e70955a546ae06844fb052f35be421376024",
+          "sha1": "10a73ef7b872c02b5e560d6e0cf9e7cc3ceb8e6f",
+          "md5": "bb6c0342b943c9622e5bc6e192d1f7bb"
+        }
+      ]
+    }
+  ]
+}

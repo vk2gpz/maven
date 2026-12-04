@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-classloader",
+    "version": "1.1.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.1.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-classloader-1.1.2.jar",
+          "url": "elmer-classloader-1.1.2.jar",
+          "size": 66162,
+          "sha512": "4e17a4536e2e161a5946b8e3b2aafd09d8797d075366c45fdcc9150ed2838322bfa1569e16a6a67bf845c4ca0a9fb0440ff12ab1ecce8d9cf8acede7735477b6",
+          "sha256": "fc98e3f079deac7de36515eee60137173eced500ea457cf0c3e14f301069e2c9",
+          "sha1": "30a3dce1889c4e92fc0a447aec9d7d3a1984de38",
+          "md5": "63c0a3c98eca69e199faabe5893ac576"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.1.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-classloader-1.1.2.jar",
+          "url": "elmer-classloader-1.1.2.jar",
+          "size": 66162,
+          "sha512": "4e17a4536e2e161a5946b8e3b2aafd09d8797d075366c45fdcc9150ed2838322bfa1569e16a6a67bf845c4ca0a9fb0440ff12ab1ecce8d9cf8acede7735477b6",
+          "sha256": "fc98e3f079deac7de36515eee60137173eced500ea457cf0c3e14f301069e2c9",
+          "sha1": "30a3dce1889c4e92fc0a447aec9d7d3a1984de38",
+          "md5": "63c0a3c98eca69e199faabe5893ac576"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-classloader-1.1.2-javadoc.jar",
+          "url": "elmer-classloader-1.1.2-javadoc.jar",
+          "size": 140612,
+          "sha512": "70a23e01dca32f53c5963448c1c7268de6372d83df52e41a84146c20a7ca27779cf6d428bd4934d6fa30d651bbf3028de03ed0cb6eee57bfc17a8675ba4b3e52",
+          "sha256": "4478c9e6777e963fc50bd1fe9fe47d0f12da09c676d2fb463c4239d3edd807cf",
+          "sha1": "164882a041d0962d64a337a06f985a88ab42f4a8",
+          "md5": "af5826dcfdd35bd9dfd6c255133b28b3"
+        }
+      ]
+    }
+  ]
+}

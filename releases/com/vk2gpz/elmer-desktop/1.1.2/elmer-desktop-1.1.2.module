@@ -1,0 +1,112 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-desktop",
+    "version": "1.1.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-math",
+          "version": {
+            "requires": "1.1.2"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-script",
+          "version": {
+            "requires": "1.1.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-desktop-1.1.2.jar",
+          "url": "elmer-desktop-1.1.2.jar",
+          "size": 11507,
+          "sha512": "dc618b37d9722a89f6f4719721af926eb59f5e4894f5d8ab6c22db4362556d4640bf519def68dc0f1ceac74d6271e01c46a06622ac4950520d1e1f88c5507bca",
+          "sha256": "a1510d1d1e7a2537e04ea7a25f84988922fcdec291f7e4d41f05e2c25ee5a8b7",
+          "sha1": "556b00a27a2e9ed8cc1b9389eccdfeac4e559fce",
+          "md5": "3d0795f1aeeb82bbec7611e60d3b2833"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-math",
+          "version": {
+            "requires": "1.1.2"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-script",
+          "version": {
+            "requires": "1.1.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-desktop-1.1.2.jar",
+          "url": "elmer-desktop-1.1.2.jar",
+          "size": 11507,
+          "sha512": "dc618b37d9722a89f6f4719721af926eb59f5e4894f5d8ab6c22db4362556d4640bf519def68dc0f1ceac74d6271e01c46a06622ac4950520d1e1f88c5507bca",
+          "sha256": "a1510d1d1e7a2537e04ea7a25f84988922fcdec291f7e4d41f05e2c25ee5a8b7",
+          "sha1": "556b00a27a2e9ed8cc1b9389eccdfeac4e559fce",
+          "md5": "3d0795f1aeeb82bbec7611e60d3b2833"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-desktop-1.1.2-javadoc.jar",
+          "url": "elmer-desktop-1.1.2-javadoc.jar",
+          "size": 112032,
+          "sha512": "7f702ca6713098ca28c5c217c8b840008218a19dc9e6d5a9d4be2363a7bb097fbc565324f9d5a89bd10df6ce35f783f2a14b12a6752501cc71c12b8e4604e3eb",
+          "sha256": "c2aa1db99c1a2e89387e28edfbda092e1ab886a8701865ac32e083f0e91e6ed5",
+          "sha1": "f8802c3168dafc4216b972da94ad0c4f1c4924de",
+          "md5": "e33710db6d473e509b907e58d1787ac6"
+        }
+      ]
+    }
+  ]
+}
