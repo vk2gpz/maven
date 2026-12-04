@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-enchantment-api",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-enchantment-api-1.0.0.jar",
+          "url": "elmer-mc-enchantment-api-1.0.0.jar",
+          "size": 10180,
+          "sha512": "0b7be2a66c5c204e9457f1a19d0c0b7cf4d230e316daf2bbd0e3bd69c8dbbcfb09aeca8fe33e42e94017c757890d56ae6a791990941f0acb25c70db41109e0de",
+          "sha256": "375d014667fcb0c31cd814669b162d279a1424de89425d3a3f3b70bebffc9d65",
+          "sha1": "656d07410d39b5ae3ed0a9e75db6c82e942c0e60",
+          "md5": "47f7335cb58352574426bfbda9126662"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-mc-reflect",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "com.vk2gpz",
+          "module": "elmer-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "elmer-mc-enchantment-api-1.0.0.jar",
+          "url": "elmer-mc-enchantment-api-1.0.0.jar",
+          "size": 10180,
+          "sha512": "0b7be2a66c5c204e9457f1a19d0c0b7cf4d230e316daf2bbd0e3bd69c8dbbcfb09aeca8fe33e42e94017c757890d56ae6a791990941f0acb25c70db41109e0de",
+          "sha256": "375d014667fcb0c31cd814669b162d279a1424de89425d3a3f3b70bebffc9d65",
+          "sha1": "656d07410d39b5ae3ed0a9e75db6c82e942c0e60",
+          "md5": "47f7335cb58352574426bfbda9126662"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-enchantment-api-1.0.0-javadoc.jar",
+          "url": "elmer-mc-enchantment-api-1.0.0-javadoc.jar",
+          "size": 4168715,
+          "sha512": "9fb510b0028489a97626b90751d1847abe56d1dc9f9ab26d719c7c9c03fc69677dff917837152f4b581254e3b6b8abd6943351b8a4134bcd5920920374dfae1b",
+          "sha256": "cce7ec7ff14b498c05e7d0929bc1ebfb25e038900ce6755d9603c0614dbaf731",
+          "sha1": "222b076eef99fdf85fd1bd5e02fa94e936ec7c45",
+          "md5": "4563dac4a8e148c7358973f1433312ca"
+        }
+      ]
+    }
+  ]
+}
