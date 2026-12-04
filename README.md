@@ -23,7 +23,7 @@ All packages are in the group `com.vk2gpz`. The javadoc link opens the javadoc o
 | **elmer-discord**<br>`com.vk2gpz:elmer-discord:1.1.1` | 1.1.1 | elmer discord (optional): Discord4J helpers | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-discord/) |
 | **elmer-math**<br>`com.vk2gpz:elmer-math:1.1.1` | 1.1.1 | elmer math: numerical methods, statistics, and geometry | [1.1.1](https://repo.vk2gpz.com/javadoc/elmer-math/) |
 | **elmer-mc-block**<br>`com.vk2gpz:elmer-mc-block:2.0.1` | 2.0.1 | Block, sign and block-break utilities across Minecraft server versions | [2.0.1](https://repo.vk2gpz.com/javadoc/elmer-mc-block/) |
-| **elmer-mc-common**<br>`com.vk2gpz:elmer-mc-common:1.0.0` | 1.0.0 | Color and format codes and legacy names shared by the elmer-mc modules | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-common/) |
+| **elmer-mc-common**<br>`com.vk2gpz:elmer-mc-common:1.0.1` | 1.0.1 | Color and format codes and legacy names shared by the elmer-mc modules | [1.0.1](https://repo.vk2gpz.com/javadoc/elmer-mc-common/) |
 | **elmer-mc-inventory**<br>`com.vk2gpz:elmer-mc-inventory:1.0.0` | 1.0.0 | Item, skull, anvil and inventory utilities across Minecraft server versions | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-inventory/) |
 | **elmer-mc-legacy**<br>`com.vk2gpz:elmer-mc-legacy:1.0.0` | 1.0.0 | Conversion of old vkmc/VKLib names in Minecraft server data | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-legacy/) |
 | **elmer-mc-material**<br>`com.vk2gpz:elmer-mc-material:1.0.0` | 1.0.0 | Material lookup and matching across Minecraft server versions | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-material/) |
