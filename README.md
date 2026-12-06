@@ -28,6 +28,7 @@ All packages are in the group `com.vk2gpz`. The javadoc link opens the javadoc o
 | **elmer-mc-enchantment**<br>`com.vk2gpz:elmer-mc-enchantment:1.0.0` | 1.0.0 | Enchantments across Minecraft server versions | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-enchantment/) |
 | **elmer-mc-enchantment-api**<br>`com.vk2gpz:elmer-mc-enchantment-api:1.0.0` | 1.0.0 | Custom-enchantment API for elmer-mc-enchantment | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-enchantment-api/) |
 | **elmer-mc-entity**<br>`com.vk2gpz:elmer-mc-entity:1.0.0` | 1.0.0 | Entities across Minecraft server versions | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-entity/) |
+| **elmer-mc-external**<br>`com.vk2gpz:elmer-mc-external:1.0.0` | 1.0.0 | Integrations with external Minecraft plugins | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-external/) |
 | **elmer-mc-hologram**<br>`com.vk2gpz:elmer-mc-hologram:1.0.0` | 1.0.0 | Holograms across Minecraft server versions | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-hologram/) |
 | **elmer-mc-inventory**<br>`com.vk2gpz:elmer-mc-inventory:1.0.1` | 1.0.1 | Item, skull, anvil and inventory utilities across Minecraft server versions | [1.0.1](https://repo.vk2gpz.com/javadoc/elmer-mc-inventory/) |
 | **elmer-mc-io**<br>`com.vk2gpz:elmer-mc-io:1.0.0` | 1.0.0 | Data files for Minecraft plugins | [1.0.0](https://repo.vk2gpz.com/javadoc/elmer-mc-io/) |
