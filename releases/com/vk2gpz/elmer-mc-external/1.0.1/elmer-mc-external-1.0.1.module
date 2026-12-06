@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vk2gpz",
+    "module": "elmer-mc-external",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-external-1.0.1.jar",
+          "url": "elmer-mc-external-1.0.1.jar",
+          "size": 25741,
+          "sha512": "a509f30fd69b552267e04b6485dd4fee5a9cfb6e0631a1da1b9c5495a35e81b31a9ccd4e32748fb95f493e84a949ed2694e22f7ae8da775979dc340eea0b4b20",
+          "sha256": "f59595db6bba9d4f4e12d187a7f46e1eae18a2d7383b22e616495a12844ea579",
+          "sha1": "2657f831f66dffb5784a05d2d8d8ee040ed18a79",
+          "md5": "f7baa5fa0ff802318abdfff146270cb7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-external-1.0.1.jar",
+          "url": "elmer-mc-external-1.0.1.jar",
+          "size": 25741,
+          "sha512": "a509f30fd69b552267e04b6485dd4fee5a9cfb6e0631a1da1b9c5495a35e81b31a9ccd4e32748fb95f493e84a949ed2694e22f7ae8da775979dc340eea0b4b20",
+          "sha256": "f59595db6bba9d4f4e12d187a7f46e1eae18a2d7383b22e616495a12844ea579",
+          "sha1": "2657f831f66dffb5784a05d2d8d8ee040ed18a79",
+          "md5": "f7baa5fa0ff802318abdfff146270cb7"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elmer-mc-external-1.0.1-javadoc.jar",
+          "url": "elmer-mc-external-1.0.1-javadoc.jar",
+          "size": 4196561,
+          "sha512": "6684d8c8dffc19b05d9ffc015e45485456a3aad3dd40e7a21d48d2a68487bb57046e34513bf1a7de752d8650e5281434f805785fa153e072cd39055ca6567c09",
+          "sha256": "dc2d30c3a420b7bbfc92a5975245755e72188aa2c792e3f3d942cdb5dc5fb409",
+          "sha1": "bc76c21703830d22943db8701c1b721656d3b92e",
+          "md5": "f86bf622ebe1ffe8e16119687735d337"
+        }
+      ]
+    }
+  ]
+}
